@@ -1,0 +1,21 @@
+h1, h2 {
+  text-align: center;
+}
+
+div {
+  text-align: center;
+  margin: 20px;
+}
+
+input, select, button {
+  padding: 8px;
+  margin: 5px;
+}
+
+button {
+  cursor: pointer;
+}
+
+li {
+  margin: 15px;
+}

@@ -1,0 +1,29 @@
+<h1>Cadastro de Doces</h1>
+
+<div>
+  <input type="text" [(ngModel)]="nome" placeholder="Nome do doce">
+  <input type="number" [(ngModel)]="preco" placeholder="Preço">
+  <input type="number" [(ngModel)]="quantidade" placeholder="Quantidade">
+
+  <select [(ngModel)]="categoria">
+    <option value="">Categoria</option>
+    <option value="Chocolate">Chocolate</option>
+    <option value="Bala">Bala</option>
+    <option value="Doce">Doce</option>
+  </select>
+
+  <button type="button" (click)="salvar()">Salvar</button>
+</div>
+
+<hr>
+
+<h2>Lista de Doces</h2>
+
+<ul>
+  <li *ngFor="let doce of doces">
+    {{ doce.nome }} - R$ {{ doce.preco }} - Quantidade: {{ doce.quantidade }} - {{ doce.categoria }}
+
+    <button type="button" (click)="editar(doce)">Editar</button>
+    <button type="button" (click)="excluir(doce._id)">Excluir</button>
+  </li>
+</ul>
